@@ -7,7 +7,7 @@ ini memasang papan sensor tetes di atas plafon pada titik
 rawan, lalu membunyikan alarm di dalam ruangan sebelum
 nodanya membesar.
 
-Video YouTube (Short): link menyusul setelah upload
+Video YouTube (Short): https://youtube.com/shorts/x2JGYHhUwn8
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Cara kerja
