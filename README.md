@@ -8,6 +8,7 @@ rawan, lalu membunyikan alarm di dalam ruangan sebelum
 nodanya membesar.
 
 Video YouTube (Short): https://youtube.com/shorts/x2JGYHhUwn8
+Video tutorial lengkap: https://www.youtube.com/watch?v=ubGFJsiCwq8
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Cara kerja
